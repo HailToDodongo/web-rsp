@@ -27,7 +27,7 @@ npm run build
 
 # License
 
-© 2025 - Max Bebök (HailToDodongo)
+© 2025-2027 - Max Bebök (HailToDodongo)
 
 WebRSP is licensed under the MIT License, see the LICENSE file for more information.
 
